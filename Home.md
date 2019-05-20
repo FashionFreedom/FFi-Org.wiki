@@ -2,9 +2,10 @@
 
 This wiki contains info about the FFi organization.
 
-* [Statutes](Statutes)
-* [Road Map](Road-Map)
+* [Statutes and Mission Statement](Statutes-of-Fashion-Freedom-Initiative)
 * [Code of Conduct](Code-of-Conduct)
+* [Road Map](Road-Map)
+
 
 
 
