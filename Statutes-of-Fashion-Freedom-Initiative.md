@@ -1,8 +1,6 @@
 _The following is a reprint of original statutes which create the FFi as a project of NLNet and the Commons Conservancy.
 The original document of record is located at https://dracc.commonsconservancy.org/0021/_
 
-# Statutes of Fashion Freedom Initiative
-
 **Title:**	Statutes of Fashion Freedom Initiative  
 **DRACC:**	0021  
 **DRACC alias:**	FFI-0000  
